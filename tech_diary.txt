@@ -1,0 +1,29 @@
+
+                __         .__          ._._._.
+   ____   _____/  |_  ____ |  |__ _____ | | | |
+  / ___\ /  _ \   __\/ ___\|  |  \\__  \| | | |
+ / /_/  >  <_> )  | \  \___|   Y  \/ __ \\|\|\|
+ \___  / \____/|__|  \___  >___|  (____  /_____
+/_____/                  \/     \/     \/\/\/\/
+
+
+== == == ==  PROFILE == == == ==
+
+Name:Alexander
+Roll Number:12345
+
+== == == == FAVOURITE COMMANDS == == == == 
+
+1.ls -Lists directory contents 
+2.cd -Changes the directory
+3.mkdir -Creates a new directory
+4.cat -Displays or combines file contents
+5.mv -Displays or combines file contents
+
+== == == == COMMAND LOG == == == ==
+
+1.  nano log.txt
+2.  nano profile.txt
+3.  nano commands.txt
+4.  history | tail -n 5 > log.txt\n
+5.  nano log.txt

@@ -1,0 +1,6 @@
+== == == == COMMAND LOG == == == ==
+1.  nano log.txt
+2.  nano profile.txt
+3.  nano commands.txt
+4.  history | tail -n 5 > log.txt\n
+5.  nano log.txt

@@ -1,0 +1,7 @@
+== == == == FAVOURITE COMMANDS == == == == 
+
+1.ls -Lists directory contents 
+2.cd -Changes the directory
+3.mkdir -Creates a new directory
+4.cat -Displays or combines file contents
+5.mv -Displays or combines file contents
